@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
+<meta name="color-scheme" content="light">
 <title>Himalayan Momo Station — Nepalese Momo on Portage Avenue, Winnipeg</title>
 <meta name="description" content="Himalayan Momo Station, a Nepalese restaurant at 500 Portage Avenue, Winnipeg. Steamed, fried, jhol and chilli momo, ten pieces at a time. Call (204) 416-5566.">
 <meta property="og:type" content="restaurant">
@@ -20,21 +20,13 @@
 </script>
 <style>
 :root{
-  color-scheme:light dark;
-  --bg:#e7ebf4; --bg2:#dde4f0; --paper:#f5f7fc; --ink:#16213c; --ink2:#43506e;
-  --red:#c62f1f; --red-ink:#ffffff; --tape:#f0b400; --leaf:#47663a;
-  --line:rgba(22,33,60,.22); --stitch:rgba(22,33,60,.45);
-  --shadow:0 24px 50px rgba(22,33,60,.18);
+  color-scheme:light;
+  --bg:#f8f1de; --bg2:#f3e7cf; --paper:#fffaf0; --ink:#1a2748; --ink2:#4b5875;
+  --red:#b82a1a; --red-ink:#ffffff; --tape:#f0b400; --leaf:#47663a;
+  --line:rgba(107,124,158,.26); --stitch:rgba(74,90,122,.45);
+  --shadow:0 24px 50px rgba(26,39,72,.16);
   --serif:"Gloock",Georgia,serif; --sans:"Archivo",system-ui,sans-serif;
   --mono:"Space Mono",ui-monospace,monospace; --deva:"Noto Sans Devanagari",sans-serif;
-}
-@media (prefers-color-scheme:dark){
-  :root{
-    --bg:#0d1424; --bg2:#101a30; --paper:#16213c; --ink:#eef1f8; --ink2:#a9b4cc;
-    --red:#e2482f; --tape:#ffc21a; --leaf:#8fb573;
-    --line:rgba(238,241,248,.2); --stitch:rgba(238,241,248,.45);
-    --shadow:0 24px 50px rgba(0,0,0,.45);
-  }
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -152,7 +144,11 @@ h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.2rem,6vw,3.8rem);l
 .pleat-msg{font-family:var(--mono);font-size:.9rem;color:var(--ink2);min-height:1.5em;margin-top:18px}
 
 /* fitting / order ticket */
-.fitting{background:var(--bg2);border-block:2px solid var(--ink)}
+.fitting{background:var(--bg2);border-block:2px solid var(--ink);
+  background-image:
+    linear-gradient(var(--line) 1px,transparent 1px),
+    linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:56px 56px;background-position:center top}
 .fit-grid{display:grid;gap:36px}
 @media(min-width:900px){.fit-grid{grid-template-columns:1.1fr .9fr;align-items:start}}
 fieldset{border:0;margin:0 0 26px;padding:0}
@@ -214,26 +210,29 @@ legend{font-family:var(--mono);font-size:.8rem;font-weight:700;letter-spacing:.1
 .pass-grid figcaption span{color:var(--ink2);text-transform:none;letter-spacing:0}
 
 /* menu pattern book */
-.menu-sec{background:var(--ink);color:var(--bg);border-block:2px solid var(--ink)}
-.menu-sec .sec-sub{color:color-mix(in srgb,var(--bg) 72%,transparent)}
-.menu-sec .sec-no{color:var(--tape)}
+.menu-sec{background:var(--bg2);color:var(--ink);border-block:2px solid var(--ink);
+  background-image:
+    linear-gradient(var(--line) 1px,transparent 1px),
+    linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:56px 56px;background-position:center top}
+.menu-sec .sec-sub{color:var(--ink2)}
 .menu-grid{display:grid;gap:48px}
 @media(min-width:900px){.menu-grid{grid-template-columns:1.25fr .75fr}}
-.menu-sec h3{font-family:var(--mono);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--tape);margin:0 0 16px}
+.menu-sec h3{font-family:var(--mono);font-size:.85rem;letter-spacing:.14em;text-transform:uppercase;color:var(--red);margin:0 0 16px}
 table{width:100%;border-collapse:collapse;font-size:1rem}
-th,td{padding:12px 8px;text-align:right;border-bottom:1px dashed color-mix(in srgb,var(--bg) 35%,transparent)}
+th,td{padding:12px 8px;text-align:right;border-bottom:1px dashed var(--stitch)}
 th:first-child,td:first-child{text-align:left;padding-left:0}
 th{font-family:var(--mono);font-size:.76rem;text-transform:uppercase;letter-spacing:.1em;
-  color:color-mix(in srgb,var(--bg) 65%,transparent);font-weight:700}
+  color:var(--ink2);font-weight:700}
 td{font-family:var(--mono)}
 td:first-child{font-family:var(--sans);font-weight:700}
 .menu-list{list-style:none;margin:0 0 40px;padding:0}
-.menu-list li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed color-mix(in srgb,var(--bg) 35%,transparent)}
-.menu-list .dots{flex:1;border-bottom:2px dotted color-mix(in srgb,var(--bg) 40%,transparent);transform:translateY(-4px)}
+.menu-list li{display:flex;align-items:baseline;gap:10px;padding:11px 0;border-bottom:1px dashed var(--stitch)}
+.menu-list .dots{flex:1;border-bottom:2px dotted var(--stitch);transform:translateY(-4px)}
 .menu-list .p{font-family:var(--mono);font-weight:700}
 .menu-notes{display:flex;gap:12px;flex-wrap:wrap;margin-top:44px}
 .menu-notes span{font-family:var(--mono);font-size:.82rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
-  border:2px dashed var(--tape);color:var(--tape);border-radius:999px;padding:10px 18px}
+  background:var(--tape);border:2px dashed var(--ink);color:var(--ink);border-radius:999px;padding:10px 18px}
 
 /* crowd / visit */
 .crowd-grid{display:grid;gap:18px}
